@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large datasets
+raw/
+dataset_yolo/
+*.zip
+*.rar
+*.7z
+
+# YOLO outputs
+runs/
+wandb/
+*.cache
+
+# OS
+.DS_Store
+Thumbs.db

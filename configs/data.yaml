@@ -1,0 +1,11 @@
+path: /content/pcb_work/dataset_yolo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: mouse_bite
+  1: open_circuit
+  2: short
+  3: spur
+  4: spurious_copper
